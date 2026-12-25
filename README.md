@@ -14,7 +14,24 @@ Current versions:
 [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=W5BR6K29BQX7E)
 
 ## See also
-- <a href="https://wordpress.org/plugins/kirilkirkov-pdf-invoice-manager/" title="Electronic invoicing and warehouse management plugin which allows you to issue, send and download invoices as pdf file">Invoct – PDF Invoices & Billing for WooCommerce and WordPress</a> - <b>Invoct</b> is FREE powerful Invoice Generator for WordPress — designed to work standalone or seamlessly with WooCommerce including <b>Periodic Invoicing</b>, <b>PDF Generation</b>, <b>API Integration</b> and many more..
+<table>
+<tbody>
+<tr>
+<td width="96" align="center"><a href="https://github.com/dbdron-app/dbdron"><img src="https://raw.githubusercontent.com/dbdron-app/dbdron/main/assets/icon.png" width="72" alt="DBDron app icon"></a></td>
+<td><a href="https://github.com/dbdron-app/dbdron"><b>DBDron: free database client for Mac</b></a><br>
+Open your shop's MySQL database in a fast, native app. Browse tables, edit rows and write SQL with autocomplete. Works with PostgreSQL, SQLite, Redis, MongoDB and more, too.<br>
+<a href="https://github.com/dbdron-app/dbdron#install-dbdron-on-your-mac"><b>Download for macOS</b></a></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td width="96" align="center"><a href="https://wordpress.org/plugins/kirilkirkov-pdf-invoice-manager/"><img src="https://ps.w.org/kirilkirkov-pdf-invoice-manager/assets/icon-256x256.png" width="58" alt="Invoct plugin icon"></a></td>
+<td><a href="https://wordpress.org/plugins/kirilkirkov-pdf-invoice-manager/" title="Electronic invoicing and warehouse management plugin which allows you to issue, send and download invoices as pdf file"><b>Invoct – PDF Invoices & Billing for WooCommerce and WordPress</b></a><br>
+<b>Invoct</b> is FREE powerful Invoice Generator for WordPress — designed to work standalone or seamlessly with WooCommerce including <b>Periodic Invoicing</b>, <b>PDF Generation</b>, <b>API Integration</b> and many more..<br>
+<a href="https://wordpress.org/plugins/kirilkirkov-pdf-invoice-manager/"><b>Download from WordPress.org</b></a></td>
+</tr>
+</tbody>
+</table>
 
 ## Support of following features
 

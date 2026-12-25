@@ -205,6 +205,7 @@ $route['admin/history/(:num)'] = "admin/settings/history/index/$1";
 // ADVANCED SETTINGS
 $route['admin/languages'] = "admin/advanced_settings/languages";
 $route['admin/filemanager'] = "admin/advanced_settings/filemanager";
+$route['admin/filemanager/connector'] = "admin/advanced_settings/filemanager/connector";
 $route['admin/adminusers'] = "admin/advanced_settings/adminusers";
 // TEXTUAL PAGES
 $route['admin/pageedit/(:any)'] = "admin/textual_pages/TextualPages/pageEdit/$1";

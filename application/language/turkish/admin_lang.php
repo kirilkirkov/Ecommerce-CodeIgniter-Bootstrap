@@ -1,0 +1,41 @@
+<?php
+
+$lang['home'] = 'Ana sayfa';
+$lang['production'] = 'Siteyi görüntüle';
+$lang['pass_change'] = 'Şifre değiştirme';
+$lang['security'] = 'Güvenlik';
+$lang['changed'] = 'Değiştirildi';
+$lang['change_my_password'] = 'Şifremi değiştir';
+$lang['calculator'] = 'Hesap makinesi';
+$lang['new_password'] = 'Yeni şifre';
+$lang['password_strength'] = 'Şifre gücü';
+$lang['generate_password'] = 'Şifre oluştur';
+$lang['ECOMMERCE'] = 'E-ticaret';
+$lang['find_product'] = 'Ürün bul';
+$lang['search_in_products'] = 'Ürünlerde ara';
+$lang['publish_product'] = 'Ürün yayınla';
+$lang['brands'] = 'Markalar';
+$lang['shop_categories'] = 'Mağaza kategorileri';
+$lang['orders'] = 'Siparişler';
+$lang['discount_codes'] = 'İndirim kodları';
+$lang['publish_post'] = 'Yazı yayınla';
+$lang['BLOG'] = 'Blog';
+$lang['posts'] = 'Yazılar';
+$lang['TEXTUAL_PAGES'] = 'Metin sayfaları';
+$lang['SETTINGS'] = 'Ayarlar';
+$lang['styling'] = 'Görünüm';
+$lang['templates'] = 'Şablonlar';
+$lang['titles_/_descriptions'] = 'Başlıklar / açıklamalar';
+$lang['active_pages'] = 'Aktif sayfalar';
+$lang['subscribed_emails'] = 'Abone e-postaları';
+$lang['activity_history'] = 'Etkinlik geçmişi';
+$lang['ADVANCED_SETTINGS'] = 'Gelişmiş ayarlar';
+$lang['VENDORS'] = 'SATICILAR';
+$lang['list_vendors'] = 'Satıcı listesi';
+$lang['languages'] = 'Diller';
+$lang['file_manager'] = 'Dosya yöneticisi';
+$lang['admin_users'] = 'Yöneticiler';
+$lang['there_are_some_errors_that_you_must_fix'] = 'Düzeltmeniz gereken bazı hatalar var';
+$lang['history'] = 'Geçmiş';
+$lang['close'] = 'Kapat';
+

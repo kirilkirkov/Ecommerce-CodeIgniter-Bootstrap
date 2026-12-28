@@ -175,7 +175,10 @@ class Languages extends ADMIN_Controller
         if ($newLang != '') {
             $from = 'application' . DIRECTORY_SEPARATOR . 'language' . DIRECTORY_SEPARATOR . MY_DEFAULT_LANGUAGE_NAME;
             $to = 'application' . DIRECTORY_SEPARATOR . 'language' . DIRECTORY_SEPARATOR . $newLang;
-            rcopy($from, $to);
+            // Keep the translation if the language folder is already there
+            if (!file_exists($to)) {
+                rcopy($from, $to);
+            }
         }
     }
 

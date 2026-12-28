@@ -6,7 +6,7 @@ body { color : #424449; font-family : arial; padding-top : 0; }
 #languages-bar .phone { color : #f1f1f1; font-weight : bold; }
 #languages-bar .phone span { margin-right : 5px; }
 #languages-bar ul { margin : 0; margin-left : -10px; padding : 0; }
-#languages-bar ul li { border-right : 1px solid #efefef; display : inline; margin-left : 10px; padding-right : 10px; text-transform : capitalize; }
+#languages-bar ul li { border-right : 1px solid #efefef; display : inline; white-space : nowrap; margin-left : 10px; padding-right : 10px; text-transform : capitalize; }
 #languages-bar ul li a { color : #efefef; font-size : 13px; }
 #languages-bar ul li img { height : 11px; margin-right : 2px; margin-top : -2px; width : 16px; }
 #languages-bar ul li.last-item { border-right : none; }

@@ -75,7 +75,7 @@
                             ?> 
                             <div class="dropdown dropdown-langs">
                                 <button class="dropdown-toggle" type="button" data-toggle="dropdown">
-                                    <img src="<?= base_url('attachments/lang_flags/' . MY_LANGUAGE_ABBR . '.jpg') ?>" alt="<?= MY_LANGUAGE_ABBR ?>">
+                                    <img src="<?= base_url('attachments/lang_flags/' . ($allLanguages[MY_LANGUAGE_ABBR]['flag'] ?? MY_LANGUAGE_ABBR . '.jpg')) ?>" alt="<?= MY_LANGUAGE_ABBR ?>">
                                     <span class="caret"></span>
                                 </button>
                                 <ul class="dropdown-menu">  

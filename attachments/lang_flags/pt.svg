@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="11" viewBox="0 0 3 2" role="img" aria-label="Brazil flag">
+  <rect width="3" height="2" fill="#009739"/>
+  <polygon points="0.25,1 1.5,0.24 2.75,1 1.5,1.76" fill="#fedd00"/>
+  <circle cx="1.5" cy="1" r="0.5" fill="#012169"/>
+  <!-- White band (simplified) -->
+  <path d="M1.02 0.86 Q1.58 0.82 1.95 1.2" fill="none" stroke="#ffffff" stroke-width="0.09"/>
+</svg>
+

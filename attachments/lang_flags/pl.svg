@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="11" viewBox="0 0 3 2" role="img" aria-label="Poland flag">
+  <rect width="3" height="2" fill="#ffffff"/>
+  <rect width="3" height="1" y="1" fill="#dc143c"/>
+  <!-- Thin edge, so the white stripe is visible on a white page -->
+  <rect x="0.04" y="0.04" width="2.92" height="1.92" fill="none" stroke="#c8c8c8" stroke-width="0.08"/>
+</svg>
+

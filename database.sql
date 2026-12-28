@@ -76,7 +76,7 @@ CREATE TABLE IF NOT EXISTS `languages` (
   `currencyKey` varchar(5) NOT NULL,
   `flag` varchar(255) NOT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=10 ;
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=15 ;
 
 
 INSERT INTO `languages` (`id`, `abbr`, `name`, `currency`, `currencyKey`, `flag`) VALUES
@@ -88,7 +88,12 @@ INSERT INTO `languages` (`id`, `abbr`, `name`, `currency`, `currencyKey`, `flag`
 (6, 'hi', 'hindi', '₹', 'INR', 'hi.svg'),
 (7, 'de', 'german', '€', 'EUR', 'de.svg'),
 (8, 'es', 'spanish', '€', 'EUR', 'es.svg'),
-(9, 'zh', 'chinese', '¥', 'CNY', 'zh.svg');
+(9, 'zh', 'chinese', '¥', 'CNY', 'zh.svg'),
+(10, 'pt', 'portuguese', 'R$', 'BRL', 'pt.svg'),
+(11, 'tr', 'turkish', '₺', 'TRY', 'tr.svg'),
+(12, 'it', 'italian', '€', 'EUR', 'it.svg'),
+(13, 'ru', 'russian', '₽', 'RUB', 'ru.svg'),
+(14, 'pl', 'polish', 'zł', 'PLN', 'pl.svg');
 
 
 CREATE TABLE IF NOT EXISTS `orders` (

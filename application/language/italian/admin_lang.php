@@ -1,0 +1,41 @@
+<?php
+
+$lang['home'] = 'Home';
+$lang['production'] = 'Vai al sito';
+$lang['pass_change'] = 'Cambio password';
+$lang['security'] = 'Sicurezza';
+$lang['changed'] = 'Modificata';
+$lang['change_my_password'] = 'Cambia la mia password';
+$lang['calculator'] = 'Calcolatrice';
+$lang['new_password'] = 'Nuova password';
+$lang['password_strength'] = 'Sicurezza della password';
+$lang['generate_password'] = 'Genera password';
+$lang['ECOMMERCE'] = 'E-commerce';
+$lang['find_product'] = 'Trova prodotto';
+$lang['search_in_products'] = 'Cerca nei prodotti';
+$lang['publish_product'] = 'Pubblica prodotto';
+$lang['brands'] = 'Marche';
+$lang['shop_categories'] = 'Categorie del negozio';
+$lang['orders'] = 'Ordini';
+$lang['discount_codes'] = 'Codici sconto';
+$lang['publish_post'] = 'Pubblica articolo';
+$lang['BLOG'] = 'Blog';
+$lang['posts'] = 'Articoli';
+$lang['TEXTUAL_PAGES'] = 'Pagine di testo';
+$lang['SETTINGS'] = 'Impostazioni';
+$lang['styling'] = 'Stile';
+$lang['templates'] = 'Modelli';
+$lang['titles_/_descriptions'] = 'Titoli / descrizioni';
+$lang['active_pages'] = 'Pagine attive';
+$lang['subscribed_emails'] = 'Email iscritte';
+$lang['activity_history'] = 'Cronologia attività';
+$lang['ADVANCED_SETTINGS'] = 'Impostazioni avanzate';
+$lang['VENDORS'] = 'VENDITORI';
+$lang['list_vendors'] = 'Elenco venditori';
+$lang['languages'] = 'Lingue';
+$lang['file_manager'] = 'Gestione file';
+$lang['admin_users'] = 'Amministratori';
+$lang['there_are_some_errors_that_you_must_fix'] = 'Ci sono alcuni errori da correggere';
+$lang['history'] = 'Cronologia';
+$lang['close'] = 'Chiudi';
+

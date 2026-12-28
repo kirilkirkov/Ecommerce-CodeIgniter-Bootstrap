@@ -87,6 +87,11 @@ Notes:
 - ![CodeIgniter Ecommerce Spanish](https://raw.githubusercontent.com/kirilkirkov/Shopping-Cart-Solution-CodeIgniter/master/attachments/lang_flags/es.svg "Spanish Translation CodeIgniter") Spanish
 - ![CodeIgniter Ecommerce Chinese](https://raw.githubusercontent.com/kirilkirkov/Shopping-Cart-Solution-CodeIgniter/master/attachments/lang_flags/zh.svg "Simplified Chinese Translation CodeIgniter") Chinese (Simplified)
 - ![CodeIgniter Ecommerce Indonesian](https://raw.githubusercontent.com/kirilkirkov/Shopping-Cart-Solution-CodeIgniter/master/attachments/lang_flags/id.jpg "Indonesian Translation CodeIgniter") Indonesian
+- ![CodeIgniter Ecommerce Portuguese](https://raw.githubusercontent.com/kirilkirkov/Shopping-Cart-Solution-CodeIgniter/master/attachments/lang_flags/pt.svg "Brazilian Portuguese Translation CodeIgniter") Portuguese (Brazil)
+- ![CodeIgniter Ecommerce Turkish](https://raw.githubusercontent.com/kirilkirkov/Shopping-Cart-Solution-CodeIgniter/master/attachments/lang_flags/tr.svg "Turkish Translation CodeIgniter") Turkish
+- ![CodeIgniter Ecommerce Italian](https://raw.githubusercontent.com/kirilkirkov/Shopping-Cart-Solution-CodeIgniter/master/attachments/lang_flags/it.svg "Italian Translation CodeIgniter") Italian
+- ![CodeIgniter Ecommerce Russian](https://raw.githubusercontent.com/kirilkirkov/Shopping-Cart-Solution-CodeIgniter/master/attachments/lang_flags/ru.svg "Russian Translation CodeIgniter") Russian
+- ![CodeIgniter Ecommerce Polish](https://raw.githubusercontent.com/kirilkirkov/Shopping-Cart-Solution-CodeIgniter/master/attachments/lang_flags/pl.svg "Polish Translation CodeIgniter") Polish
 
 ## Login to administration with
 - Administration url - /admin (eg. https://yourwebsite.com/admin)

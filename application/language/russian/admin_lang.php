@@ -1,0 +1,41 @@
+<?php
+
+$lang['home'] = 'Главная';
+$lang['production'] = 'Перейти на сайт';
+$lang['pass_change'] = 'Смена пароля';
+$lang['security'] = 'Безопасность';
+$lang['changed'] = 'Изменено';
+$lang['change_my_password'] = 'Сменить мой пароль';
+$lang['calculator'] = 'Калькулятор';
+$lang['new_password'] = 'Новый пароль';
+$lang['password_strength'] = 'Надёжность пароля';
+$lang['generate_password'] = 'Сгенерировать пароль';
+$lang['ECOMMERCE'] = 'Электронная торговля';
+$lang['find_product'] = 'Найти товар';
+$lang['search_in_products'] = 'Поиск по товарам';
+$lang['publish_product'] = 'Опубликовать товар';
+$lang['brands'] = 'Бренды';
+$lang['shop_categories'] = 'Категории магазина';
+$lang['orders'] = 'Заказы';
+$lang['discount_codes'] = 'Коды скидок';
+$lang['publish_post'] = 'Опубликовать статью';
+$lang['BLOG'] = 'Блог';
+$lang['posts'] = 'Статьи';
+$lang['TEXTUAL_PAGES'] = 'Текстовые страницы';
+$lang['SETTINGS'] = 'Настройки';
+$lang['styling'] = 'Оформление';
+$lang['templates'] = 'Шаблоны';
+$lang['titles_/_descriptions'] = 'Заголовки / описания';
+$lang['active_pages'] = 'Активные страницы';
+$lang['subscribed_emails'] = 'Подписанные адреса';
+$lang['activity_history'] = 'История действий';
+$lang['ADVANCED_SETTINGS'] = 'Расширенные настройки';
+$lang['VENDORS'] = 'ПРОДАВЦЫ';
+$lang['list_vendors'] = 'Список продавцов';
+$lang['languages'] = 'Языки';
+$lang['file_manager'] = 'Файловый менеджер';
+$lang['admin_users'] = 'Администраторы';
+$lang['there_are_some_errors_that_you_must_fix'] = 'Есть ошибки, которые нужно исправить';
+$lang['history'] = 'История';
+$lang['close'] = 'Закрыть';
+

@@ -1,0 +1,41 @@
+<?php
+
+$lang['home'] = 'Strona główna';
+$lang['production'] = 'Przejdź do sklepu';
+$lang['pass_change'] = 'Zmiana hasła';
+$lang['security'] = 'Bezpieczeństwo';
+$lang['changed'] = 'Zmieniono';
+$lang['change_my_password'] = 'Zmień moje hasło';
+$lang['calculator'] = 'Kalkulator';
+$lang['new_password'] = 'Nowe hasło';
+$lang['password_strength'] = 'Siła hasła';
+$lang['generate_password'] = 'Wygeneruj hasło';
+$lang['ECOMMERCE'] = 'E-commerce';
+$lang['find_product'] = 'Znajdź produkt';
+$lang['search_in_products'] = 'Szukaj w produktach';
+$lang['publish_product'] = 'Opublikuj produkt';
+$lang['brands'] = 'Marki';
+$lang['shop_categories'] = 'Kategorie sklepu';
+$lang['orders'] = 'Zamówienia';
+$lang['discount_codes'] = 'Kody rabatowe';
+$lang['publish_post'] = 'Opublikuj wpis';
+$lang['BLOG'] = 'Blog';
+$lang['posts'] = 'Wpisy';
+$lang['TEXTUAL_PAGES'] = 'Strony tekstowe';
+$lang['SETTINGS'] = 'Ustawienia';
+$lang['styling'] = 'Wygląd';
+$lang['templates'] = 'Szablony';
+$lang['titles_/_descriptions'] = 'Tytuły / opisy';
+$lang['active_pages'] = 'Aktywne strony';
+$lang['subscribed_emails'] = 'Zapisane adresy e-mail';
+$lang['activity_history'] = 'Historia aktywności';
+$lang['ADVANCED_SETTINGS'] = 'Ustawienia zaawansowane';
+$lang['VENDORS'] = 'SPRZEDAWCY';
+$lang['list_vendors'] = 'Lista sprzedawców';
+$lang['languages'] = 'Języki';
+$lang['file_manager'] = 'Menedżer plików';
+$lang['admin_users'] = 'Administratorzy';
+$lang['there_are_some_errors_that_you_must_fix'] = 'Są błędy, które musisz poprawić';
+$lang['history'] = 'Historia';
+$lang['close'] = 'Zamknij';
+

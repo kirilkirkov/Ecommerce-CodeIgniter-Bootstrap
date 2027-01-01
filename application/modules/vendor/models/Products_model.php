@@ -143,7 +143,7 @@ class Products_model extends CI_Model
         return $this->db->count_all_results('products');
     }
 
-    public function deleteProduct($id)
+    public function deleteProduct($id, $vendor_id)
     {
         $this->db->trans_begin();
 
@@ -151,7 +151,7 @@ class Products_model extends CI_Model
         $this->db->where('vendor_id', $vendor_id);
         if (!$this->db->delete('products')) {
             log_message('error', print_r($this->db->error(), true));
-        } else {
+        } elseif ($this->db->affected_rows() > 0) {
             $this->db->where('for_id', $id);
             if (!$this->db->delete('products_translations')) {
                 log_message('error', print_r($this->db->error(), true));

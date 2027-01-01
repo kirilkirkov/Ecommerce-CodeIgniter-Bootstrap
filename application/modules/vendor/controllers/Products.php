@@ -21,12 +21,6 @@ class Products extends VENDOR_Controller
 
     public function index($page = 0)
     {
-        if (isset($_GET['delete'])) {
-            $this->Products_model->deleteProduct($_GET['delete']);
-            $this->session->set_flashdata('result_delete', 'product is deleted!');
-            $this->saveHistory('Delete product id - ' . $_GET['delete']);
-            redirect('admin/products');
-        }
         $data = array();
         $head = array();
         $head['title'] = lang('vendor_products');

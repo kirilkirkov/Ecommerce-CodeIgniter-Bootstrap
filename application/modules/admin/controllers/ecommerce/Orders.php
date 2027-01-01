@@ -85,6 +85,8 @@ class Orders extends ADMIN_Controller
 
     public function deleteOrder($id)
     {
+        $this->login_check();
+
         $id = (int) $id;
         if($id == 0) {
             redirect('admin/orders');

@@ -19,6 +19,9 @@ class VENDOR_Controller extends MX_Controller
     public function __construct()
     {
         parent::__construct();
+        if ($this->Home_admin_model->getValueStore('multiVendor') != 1) {
+            show_404();
+        }
         $this->loginCheck();
         $this->setVendorInfo();
         $this->allowed_img_types = $this->config->item('allowed_img_types');

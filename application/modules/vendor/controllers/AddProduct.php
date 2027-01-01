@@ -25,6 +25,10 @@ class AddProduct extends VENDOR_Controller
 
     public function index($id = 0)
     {
+        // vendors can edit only their own products
+        if ($id > 0 && $this->Products_model->getOneProduct($id, $this->vendor_id) === false) {
+            redirect(LANG_URL . '/vendor/products');
+        }
         $trans_load = null;
         if ($id > 0 && $_POST == null) {
             $_POST = $this->Products_model->getOneProduct($id, $this->vendor_id);

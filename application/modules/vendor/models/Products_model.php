@@ -143,6 +143,13 @@ class Products_model extends CI_Model
         return $this->db->count_all_results('products');
     }
 
+    public function isFolderOfOthers($folder, $vendor_id)
+    {
+        $this->db->where('folder', $folder);
+        $this->db->where('vendor_id !=', $vendor_id);
+        return $this->db->count_all_results('products') > 0;
+    }
+
     public function deleteProduct($id, $vendor_id)
     {
         $this->db->trans_begin();

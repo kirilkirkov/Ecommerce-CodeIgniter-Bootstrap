@@ -35,6 +35,10 @@ class AddProduct extends VENDOR_Controller
             $trans_load = $this->Products_model->getTranslations($id);
         }
         if (isset($_POST['setProduct'])) {
+            if ($id == 0 && !$this->isAllowedFolder($_POST['folder'] ?? '')) {
+                $this->session->set_flashdata('result_publish', lang('vendor_product_publish_err'));
+                redirect(LANG_URL . '/vendor/products');
+            }
             $_POST['image'] = $this->uploadImage();
             $_POST['vendor_id'] = $this->vendor_id;
             $requiresApproval = $id == 0 && $this->Home_admin_model->getValueStore('requireProductApproval') == 1;
@@ -65,6 +69,15 @@ class AddProduct extends VENDOR_Controller
         $this->load->view('_parts/footer');
     }
 
+    /*
+     * Folder name is timestamp and must not be used by product of someone else
+     */
+
+    private function isAllowedFolder($folder)
+    {
+        return ctype_digit($folder) && !$this->Products_model->isFolderOfOthers($folder, $this->vendor_id);
+    }
+
     private function uploadImage()
     {
         $config['upload_path'] = './attachments/shop_images/';
@@ -90,7 +103,7 @@ class AddProduct extends VENDOR_Controller
                 return;
             }
             $folder = basename($_POST['folder'] ?? '');
-            if ($folder === '' || $folder === '.') {
+            if (!$this->isAllowedFolder($folder)) {
                 return;
             }
             $upath = $base_dir . DIRECTORY_SEPARATOR . $folder . DIRECTORY_SEPARATOR;
@@ -128,7 +141,7 @@ class AddProduct extends VENDOR_Controller
         $output = '';
         $base_dir = realpath('./attachments/shop_images');
         $folder = basename($_POST['folder'] ?? '');
-        if ($base_dir !== false && isset($_POST['folder']) && $folder !== '' && $folder !== '.') {
+        if ($base_dir !== false && $this->isAllowedFolder($folder)) {
             $dir = $base_dir . DIRECTORY_SEPARATOR . $folder . DIRECTORY_SEPARATOR;
             $resolved_dir = realpath($dir);
             if ($resolved_dir !== false && strpos($resolved_dir . DIRECTORY_SEPARATOR, $base_dir . DIRECTORY_SEPARATOR) === 0 && is_dir($resolved_dir)) {
@@ -171,7 +184,7 @@ class AddProduct extends VENDOR_Controller
             }
             $folder = basename($_POST['folder'] ?? '');
             $image  = basename($_POST['image'] ?? '');
-            if ($folder === '' || $folder === '.' || $image === '') {
+            if (!$this->isAllowedFolder($folder) || $image === '') {
                 return;
             }
             $img_path = $base_dir . DIRECTORY_SEPARATOR . $folder . DIRECTORY_SEPARATOR . $image;
